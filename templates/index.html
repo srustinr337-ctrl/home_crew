@@ -1,0 +1,391 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HomeCrew | Home Services Made Easy</title>
+
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="container nav-content">
+
+       <a href="#" class="logo">
+    <span class="logo-icon">
+        <svg viewBox="0 0 24 24" fill="none"
+             xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 10.5L12 3L21 10.5"
+                  stroke="white" stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"/>
+            <path d="M5 9.5V20H19V9.5"
+                  stroke="white" stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"/>
+            <path d="M9 20V14H15V20"
+                  stroke="white" stroke-width="2"
+                  stroke-linejoin="round"/>
+        </svg>
+    </span>
+    HomeCrew
+</a>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#about">About Us</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="/login/" class="login-btn">Login</a>
+            <a href="/register/" class="signup-btn">Get Started</a>
+        </div>
+
+    </div>
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="container hero-content">
+
+        <div class="hero-text">
+
+            <span class="hero-tag">
+                YOUR HOME, OUR RESPONSIBILITY
+            </span>
+
+            <h1>
+                Home services,<br>
+                made <span>simple.</span>
+            </h1>
+
+            <p>
+                From fixing a leaking tap to transforming your home,
+                find trusted professionals for every little thing.
+                Quality service, right at your doorstep.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#services" class="primary-btn">
+                    Explore Services →
+                </a>
+
+                <a href="#how-it-works" class="secondary-btn">
+                    How it works
+                </a>
+            </div>
+
+            <div class="hero-trust">
+                <div class="trust-avatars">
+                    <span>👨</span>
+                    <span>👩</span>
+                    <span>👨</span>
+                </div>
+
+                <div>
+                    <strong>Trusted home professionals</strong>
+                    <small>Quality service at your convenience</small>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1000"
+                alt="Professional home cleaning service">
+
+            <div class="floating-card">
+                <span class="floating-icon">✓</span>
+                <div>
+                    <strong>Reliable Professionals</strong>
+                    <small>Service you can count on</small>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES SECTION -->
+<section class="services section-padding" id="services">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>WHAT WE OFFER</span>
+            <h2>Everything your home needs.</h2>
+            <p>Professional solutions for all your home maintenance needs.</p>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=500"
+                         alt="Electrical repair">
+                </div>
+                <div class="service-info">
+                    <h3>Electrical Services</h3>
+                    <p>Wiring, lights, fans and electrical repairs.</p>
+                    <a href="#booking">Explore Service →</a>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=500"
+                         alt="Plumbing service">
+                </div>
+                <div class="service-info">
+                    <h3>Plumbing</h3>
+                    <p>Leak repairs, taps, pipes and bathroom fittings.</p>
+                    <a href="#booking">Explore Service →</a>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=500"
+                         alt="Home painting">
+                </div>
+                <div class="service-info">
+                    <h3>Painting</h3>
+                    <p>Give your walls a fresh and beautiful look.</p>
+                    <a href="#booking">Explore Service →</a>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=500"
+                         alt="Home cleaning">
+                </div>
+                <div class="service-info">
+                    <h3>Home Cleaning</h3>
+                    <p>Keep your home fresh, neat and spotless.</p>
+                    <a href="#booking">Explore Service →</a>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?w=500"
+                         alt="Carpentry">
+                </div>
+                <div class="service-info">
+                    <h3>Carpentry</h3>
+                    <p>Furniture repairs, doors and installations.</p>
+                    <a href="#booking">Explore Service →</a>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=500"
+                         alt="Home appliance repair">
+                </div>
+                <div class="service-info">
+                    <h3>Appliance Repair</h3>
+                    <p>Get your home appliances working again.</p>
+                    <a href="#booking">Explore Service →</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WHY CHOOSE US -->
+<section class="why-us section-padding" id="about">
+
+    <div class="container why-content">
+
+        <div class="why-image">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900"
+                 alt="Beautiful modern home">
+        </div>
+
+        <div class="why-text">
+
+            <span class="section-label">WHY HOMECREW?</span>
+
+            <h2>Your home deserves the best care.</h2>
+
+            <p>
+                Finding reliable home service professionals shouldn't
+                be difficult. HomeCrew makes it easier to connect
+                with professionals who care about your home.
+            </p>
+
+            <div class="benefit">
+                <span>✓</span>
+                <div>
+                    <h4>Trusted Professionals</h4>
+                    <p>Connect with dependable service providers.</p>
+                </div>
+            </div>
+
+            <div class="benefit">
+                <span>✓</span>
+                <div>
+                    <h4>Easy Booking</h4>
+                    <p>Book your required service in just a few steps.</p>
+                </div>
+            </div>
+
+            <div class="benefit">
+                <span>✓</span>
+                <div>
+                    <h4>Convenient Service</h4>
+                    <p>Get the help you need at your doorstep.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- HOW IT WORKS -->
+<section class="how-it-works section-padding" id="how-it-works">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>SIMPLE PROCESS</span>
+            <h2>Getting help is easy.</h2>
+            <p>Three simple steps to get your home taken care of.</p>
+        </div>
+
+        <div class="steps-grid">
+
+            <div class="step">
+                <div class="step-number">01</div>
+                <h3>Choose a Service</h3>
+                <p>Browse and select the service your home needs.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">02</div>
+                <h3>Book a Professional</h3>
+                <p>Choose a convenient time and submit your booking.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">03</div>
+                <h3>Relax & Enjoy</h3>
+                <p>Let the professionals take care of the rest.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA SECTION -->
+<section class="cta-section" id="booking">
+
+    <div class="container cta-content">
+
+        <div>
+            <span>LET'S MAKE YOUR HOME BETTER</span>
+            <h2>Your home needs a little care?</h2>
+            <p>Find the right professional and get things done with HomeCrew.</p>
+        </div>
+
+        <a href="/register/" class="cta-btn">
+            Book a Service →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <div class="footer-brand">
+           <a href="#" class="logo footer-logo">
+    <span class="logo-icon">
+        <svg viewBox="0 0 24 24" fill="none"
+             xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 10.5L12 3L21 10.5"
+                  stroke="white" stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"/>
+            <path d="M5 9.5V20H19V9.5"
+                  stroke="white" stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"/>
+            <path d="M9 20V14H15V20"
+                  stroke="white" stroke-width="2"
+                  stroke-linejoin="round"/>
+        </svg>
+    </span>
+    HomeCrew
+</a>
+
+            <p>
+                Making home maintenance easier,
+                one service at a time.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <a href="#home">Home</a>
+            <a href="#services">Our Services</a>
+            <a href="#about">About Us</a>
+            <a href="#how-it-works">How It Works</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Our Services</h4>
+            <a href="#services">Plumbing</a>
+            <a href="#services">Electrical</a>
+            <a href="#services">Painting</a>
+            <a href="#services">Cleaning</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Account</h4>
+            <a href="/login/">Login</a>
+            <a href="/register/">Register</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 HomeCrew. All rights reserved.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>
